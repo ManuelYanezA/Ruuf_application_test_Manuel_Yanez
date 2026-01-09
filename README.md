@@ -34,7 +34,9 @@ Tu solución debe pasar los siguientes casos de prueba:
 
 ## 📝 Tu Solución
 
-Deja acá el link a tu video explicando tu solución con tus palabras
+Deja acá el link a tu video explicando tu solución con tus palabras:
+
+https://www.youtube.com/watch?v=I1k7Q-Oo6so
 
 ---
 
@@ -43,13 +45,14 @@ Deja acá el link a tu video explicando tu solución con tus palabras
 Si completaste alguno de los ejercicios bonus, explica tu solución aquí:
 
 ### Bonus Implementado
-*[Indica cuál bonus implementaste: Opción 1 (techo triangular) o Opción 2 (rectángulos superpuestos)]*
+Opción 1 (techo triangular)
 
 
 
 
 ### Explicación del Bonus
-*[Explica cómo adaptaste tu algoritmo para resolver el bonus]*
+Dado que el área de un triángulo se calcula igualmente con dos parámetros, esta vez Base y Altura, se realiza el cálculo utilizando
+la fórmula (Base * ALtura) / 2, y se sigue la misma línea de razonamiento que con el caso base.
 
 
 
@@ -58,5 +61,5 @@ Si completaste alguno de los ejercicios bonus, explica tu solución aquí:
 
 ## 🤔 Supuestos y Decisiones
 
-*[Si tuviste que tomar algún supuesto o decisión de diseño, explícalo aquí]*
+Sólo se aceptan rotaciones en 90°
 

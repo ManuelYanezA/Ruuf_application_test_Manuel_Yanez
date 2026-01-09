@@ -27,6 +27,13 @@
       "roofW": 1,
       "roofH": 10,
       "expected": 5
+    },
+    {
+      "panelW": 1,
+      "panelH": 2,
+      "roofW": 1,
+      "roofH": 10,
+      "expected": 5
     }
   ]
 }

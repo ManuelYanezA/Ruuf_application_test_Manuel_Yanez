@@ -9,7 +9,7 @@ def calculate_panels(panel_width: int, panel_height: int,
     area_roof = roof_width * roof_height
     total_panels = 0
 
-    if((panel_width <= roof_width and panel_height <= roof_height) or (panel_height <= roof_width and panel_width <= roof_height)):
+    if((panel_width <= roof_width and panel_height <= roof_height or (panel_height <= roof_width and panel_width <= roof_height))):
         total_panels = area_roof // area_panel
     return total_panels
 
@@ -91,8 +91,8 @@ def main() -> None:
     print("🐕 Wuuf wuuf wuuf 🐕")
     print("================================\n")
     
-    run_tests()
     run_tests_triangle()
+    run_tests()
 
 
 if __name__ == "__main__":
