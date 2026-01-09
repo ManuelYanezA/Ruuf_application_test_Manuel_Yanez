@@ -1,0 +1,39 @@
+{
+  "testCases": [
+    {
+      "panelW": 1,
+      "panelH": 2,
+      "roofB": 2,
+      "roofH": 4,
+      "expected": 2
+    },
+    {
+      "panelW": 1,
+      "panelH": 2,
+      "roofB": 3,
+      "roofH": 5,
+      "expected": 3
+    },
+    {
+      "panelW": 2,
+      "panelH": 2,
+      "roofB": 1,
+      "roofH": 10,
+      "expected": 0
+    },
+    {
+      "panelW": 2,
+      "panelH": 1,
+      "roofB": 1,
+      "roofH": 10,
+      "expected": 2
+    },
+    {
+      "panelW": 2,
+      "panelH": 1,
+      "roofB": 4,
+      "roofH": 6,
+      "expected": 6
+    }
+  ]
+}
